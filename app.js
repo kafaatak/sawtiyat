@@ -297,7 +297,7 @@
   function setSeekVisual(pct) {
     pct = Math.max(0, Math.min(100, pct));
     $("#seekFill").style.width = pct + "%";
-    $("#seekThumb").style.right = pct + "%";
+    $("#seekThumb").style.right = "calc(9px + " + (pct / 100) + " * (100% - 18px))";
   }
   const seek = $("#seek");
   seek.addEventListener("input", () => {
