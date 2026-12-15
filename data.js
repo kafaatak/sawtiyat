@@ -384,7 +384,7 @@ const APP_DATA = {
     {
      "id": "sh1",
      "n": 1,
-     "title": "الحلقة 1",
+     "title": "الحلقة ١",
      "url": "https://archive.org/download/001_20250329_202503/001%20-%20%D8%B3%D9%84%D8%B3%D9%84%D8%A9%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF.mp3",
      "size": 37075506,
      "dur": 4627.33
@@ -392,7 +392,7 @@ const APP_DATA = {
     {
      "id": "sh2",
      "n": 2,
-     "title": "الحلقة 2",
+     "title": "الحلقة ٢",
      "url": "https://archive.org/download/001_20250329_202503/002%20-%20%D8%B3%D9%84%D8%B3%D9%84%D8%A9%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF.mp3",
      "size": 36137606,
      "dur": 4510.09
@@ -400,7 +400,7 @@ const APP_DATA = {
     {
      "id": "sh3",
      "n": 3,
-     "title": "الحلقة 3",
+     "title": "الحلقة ٣",
      "url": "https://archive.org/download/001_20250329_202503/003%20-%20%D8%B3%D9%84%D8%B3%D9%84%D8%A9%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF.mp3",
      "size": 36968509,
      "dur": 4613.96
@@ -408,7 +408,7 @@ const APP_DATA = {
     {
      "id": "sh4",
      "n": 4,
-     "title": "الحلقة 4",
+     "title": "الحلقة ٤",
      "url": "https://archive.org/download/001_20250329_202503/004%20-%20%D8%B3%D9%84%D8%B3%D9%84%D8%A9%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF.mp3",
      "size": 36385874,
      "dur": 4541.13
@@ -416,7 +416,7 @@ const APP_DATA = {
     {
      "id": "sh5",
      "n": 5,
-     "title": "الحلقة 5",
+     "title": "الحلقة ٥",
      "url": "https://archive.org/download/001_20250329_202503/005%20-%20%D8%B3%D9%84%D8%B3%D9%84%D8%A9%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF.mp3",
      "size": 37008633,
      "dur": 4618.97
@@ -424,7 +424,7 @@ const APP_DATA = {
     {
      "id": "sh6",
      "n": 6,
-     "title": "الحلقة 6",
+     "title": "الحلقة ٦",
      "url": "https://archive.org/download/001_20250329_202503/006%20-%20%D8%B3%D9%84%D8%B3%D9%84%D8%A9%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF.mp3",
      "size": 32099702,
      "dur": 4005.36
@@ -432,7 +432,7 @@ const APP_DATA = {
     {
      "id": "sh7",
      "n": 7,
-     "title": "الحلقة 7",
+     "title": "الحلقة ٧",
      "url": "https://archive.org/download/001_20250329_202503/007%20-%20%D8%B3%D9%84%D8%B3%D9%84%D8%A9%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF.mp3",
      "size": 35380264,
      "dur": 4415.43
@@ -440,7 +440,7 @@ const APP_DATA = {
     {
      "id": "sh8",
      "n": 8,
-     "title": "الحلقة 8",
+     "title": "الحلقة ٨",
      "url": "https://archive.org/download/001_20250329_202503/008%20-%20%D8%B3%D9%84%D8%B3%D9%84%D8%A9%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF.mp3",
      "size": 36645844,
      "dur": 4573.62
@@ -448,7 +448,7 @@ const APP_DATA = {
     {
      "id": "sh9",
      "n": 9,
-     "title": "الحلقة 9",
+     "title": "الحلقة ٩",
      "url": "https://archive.org/download/001_20250329_202503/009%20-%20%D8%B3%D9%84%D8%B3%D9%84%D8%A9%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF.mp3",
      "size": 34909224,
      "dur": 4356.55
@@ -456,7 +456,7 @@ const APP_DATA = {
     {
      "id": "sh10",
      "n": 10,
-     "title": "الحلقة 10",
+     "title": "الحلقة ١٠",
      "url": "https://archive.org/download/001_20250329_202503/010%20-%20%D8%B3%D9%84%D8%B3%D9%84%D8%A9%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF.mp3",
      "size": 35731350,
      "dur": 4459.31
@@ -464,7 +464,7 @@ const APP_DATA = {
     {
      "id": "sh11",
      "n": 11,
-     "title": "الحلقة 11",
+     "title": "الحلقة ١١",
      "url": "https://archive.org/download/001_20250329_202503/011%20-%20%D8%B3%D9%84%D8%B3%D9%84%D8%A9%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF.mp3",
      "size": 35619337,
      "dur": 4445.31
@@ -472,7 +472,7 @@ const APP_DATA = {
     {
      "id": "sh12",
      "n": 12,
-     "title": "الحلقة 12",
+     "title": "الحلقة ١٢",
      "url": "https://archive.org/download/001_20250329_202503/012%20-%20%D8%B3%D9%84%D8%B3%D9%84%D8%A9%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF.mp3",
      "size": 35356022,
      "dur": 4412.4
