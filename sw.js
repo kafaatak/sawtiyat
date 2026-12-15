@@ -1,4 +1,4 @@
-const CACHE = "sawtiyat-shell-v3";
+const CACHE = "sawtiyat-shell-v4";
 const SHELL = ["./", "./index.html", "./styles.css", "./app.js", "./data.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
