@@ -21,16 +21,16 @@
     </span>
     <div>
       <h1>صوتيات</h1>
-      <p class="sub">السيرة النبوية · قصص الأنبياء · الصحابة</p>
+      <p class="sub">مكتبة الشيوخ · بحث في أرشيف الإنترنت</p>
     </div>
   </div>
   <span class="net" id="netBadge" hidden>بدون نت</span>
 </header>
 
 <nav class="tabs" id="tabs" role="tablist">
-  <button class="tab" role="tab" data-tab="seerah">السيرة النبوية</button>
-  <button class="tab" role="tab" data-tab="anbiya">قصص الأنبياء</button>
-  <button class="tab" role="tab" data-tab="sahaba">الصحابة</button>
+  <button class="tab" role="tab" data-tab="suwaidan">السويدان</button>
+  <button class="tab" role="tab" data-tab="awadi">العوضي</button>
+  <button class="tab" role="tab" data-tab="search">بحث</button>
 </nav>
 
 <div class="storage-strip" id="storageStrip">
@@ -39,13 +39,32 @@
 </div>
 
 <main id="main">
-  <section class="series" id="seriesCard"></section>
-  <div class="list-head">
-    <span id="listCount"></span>
-    <button id="dlSection" class="ghost-btn">نزّل القسم كله</button>
+  <div id="library">
+    <section id="sheikhCard" class="series"></section>
+    <div id="seriesWrap"></div>
+    <p class="tail-note">الصوتيات من archive.org وكل رابط متحقَّق منه قبل ما يتحط هنا. اسم الشيخ والسلسلة والمصدر والترخيص مكتوبين فوق كل سلسلة.</p>
   </div>
-  <ul class="list" id="epList"></ul>
-  <p class="tail-note" id="tailNote"></p>
+
+  <div id="searchPane" hidden>
+    <form id="searchForm" class="search-box" autocomplete="off">
+      <input type="search" id="searchInput" placeholder="اكتب: السيرة النبوية، قصة يوسف، عمر بن الخطاب..." aria-label="بحث في أرشيف الإنترنت">
+      <button type="submit" id="searchBtn">دوّر</button>
+    </form>
+    <div class="add-bar">
+      <button type="button" id="addSheikhBtn" class="ghost-btn">＋ زوّد شيخ</button>
+      <select id="topicSel" hidden aria-label="نوع المحتوى">
+        <option value="">كل حاجة</option>
+        <option value="السيرة النبوية">السيرة النبوية</option>
+        <option value="قصص الأنبياء">قصص الأنبياء</option>
+        <option value="الصحابة">الصحابة</option>
+      </select>
+      <span class="mode-hint" id="modeHint" hidden>اكتب اسم الشيخ، وبعدين دوس «ضيف» جنب اسمه في النتايج.</span>
+    </div>
+    <div class="chips" id="chips"></div>
+    <p class="search-note">البحث بيدوّر في الصوتيات العربية على archive.org. النتايج متجمّعة باسم الشيخ، واللي مش مكتوب عليها شيخ بتيجي في «نتايج تانية».</p>
+    <div id="searchStatus" class="search-status" hidden></div>
+    <div id="searchResults"></div>
+  </div>
 </main>
 
 <footer class="player" id="player" aria-label="المشغل">
@@ -71,6 +90,7 @@
   <div class="sheet-inner">
     <h2 id="sheetTitle">تأكيد</h2>
     <p id="sheetBody"></p>
+    <input id="sheetInput" class="sheet-input" hidden aria-label="اسم المجلد">
     <div class="sheet-actions">
       <button id="sheetOk" class="primary-btn">أيوه</button>
       <button id="sheetCancel" class="ghost-btn">لأ</button>
