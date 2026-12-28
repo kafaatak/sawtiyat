@@ -129,10 +129,11 @@
     if (isSearch) { renderSearchPane(); return; }
     const g = SHEIKHS.find((x) => x.key === state.tab) || SHEIKHS[0];
     const total = g.series.reduce((a, s) => a + s.episodes.length, 0);
-    const size = g.series.reduce((a, s) => a + s.totalSize, 0);
+    const size = g.series.reduce((a, s) => a + (s.streamOnly ? 0 : s.totalSize), 0);
+    const pods = g.series.filter((s) => s.streamOnly).length;
     $("#sheikhCard").innerHTML =
       '<div class="sheikh-head"><span class="sheikh-avatar">' + esc(g.name.replace(/^(د\.|الشيخ)\s*/, "").charAt(0)) + "</span>" +
-      "<div><h2>" + esc(g.name) + "</h2><div class=\"meta\">" + ar(g.series.length) + " سلسلة · " + ar(total) + " حلقة · " + fmtSize(size) + "</div></div>" +
+      "<div><h2>" + esc(g.name) + "</h2><div class=\"meta\">" + ar(g.series.length) + " سلسلة · " + ar(total) + " حلقة · " + fmtSize(size) + (pods ? " · " + ar(pods) + " بودكاست من النت" : "") + "</div></div>" +
       (g.custom ? '<button id="delSheikh" class="link-btn" style="margin-inline-start:auto">امسح الشيخ</button>' : "") + "</div>";
     if (g.custom) $("#delSheikh").addEventListener("click", () => deleteSheikh(g));
     const wrap = $("#seriesWrap");
@@ -145,15 +146,16 @@
 
   function seriesCard(s, isOpen) {
     const card = document.createElement("section");
-    card.className = "series-card";
+    card.className = "series-card" + (s.streamOnly ? " stream" : "");
+    const stream = !!s.streamOnly;
     const done = s.episodes.filter((e) => state.dl[e.id]).length;
     const top = document.createElement("div");
     top.className = "series-top";
     top.innerHTML =
-      '<div class="txt"><div class="name">' + esc(s.series) + "</div>" +
-      '<div class="meta">' + ar(s.episodes.length) + " حلقة · " + fmtSize(s.totalSize) + (done ? " · متحمّل " + ar(done) : "") + "</div>" +
-      '<div class="src">المصدر: ' + esc(s.itemTitle) + ' — <a href="' + esc(s.sourceUrl) + '" target="_blank" rel="noopener">صفحة المصدر على archive.org</a></div>' +
-      '<div class="lic">الترخيص المكتوب على صفحة المصدر: ' + esc(s.license) + "</div></div>" +
+      '<div class="txt"><div class="name">' + esc(s.series) + (stream ? ' <span class="net-tag">من النت</span>' : "") + "</div>" +
+      '<div class="meta">' + ar(s.episodes.length) + " حلقة · " + (stream ? (s.latest ? "آخر حلقة " + esc(s.latest) : "من النت") : fmtSize(s.totalSize)) + (done ? " · متحمّل " + ar(done) : "") + "</div>" +
+      '<div class="src">المصدر: ' + esc(s.itemTitle) + ' — <a href="' + esc(s.sourceUrl) + '" target="_blank" rel="noopener">' + (stream ? "صفحة البودكاست" : "صفحة المصدر على archive.org") + "</a></div>" +
+      (stream ? '<div class="lic">' + esc(s.note || "بيتشغّل من النت مباشرة — مفيش تحميل أوفلاين.") + "</div>" : '<div class="lic">الترخيص المكتوب على صفحة المصدر: ' + esc(s.license) + "</div>") + "</div>" +
       '<button class="toggle" aria-label="فتح/قفل السلسلة">' + (isOpen ? "▴" : "▾") + "</button>";
     top.querySelector(".toggle").addEventListener("click", () => {
       state.open[seriesKey(s)] = !isOpen;
@@ -166,25 +168,30 @@
       body.className = "series-body";
       const acts = document.createElement("div");
       acts.className = "series-actions";
-      acts.innerHTML = "<span>" + (done === s.episodes.length ? "السلسلة كلها متحمّلة ✓" : "متحمّل " + ar(done) + " من " + ar(s.episodes.length)) + "</span>";
-      const dlAll = document.createElement("button");
-      dlAll.className = "ghost-btn";
-      dlAll.textContent = done === s.episodes.length ? "متكاملة" : "نزّل السلسلة";
-      dlAll.disabled = done === s.episodes.length;
-      dlAll.addEventListener("click", () => downloadSeries(s));
-      acts.appendChild(dlAll);
+      if (stream) {
+        acts.innerHTML = "<span>بيتشغّل من النت مباشرة</span><span>مفيش تحميل أوفلاين</span>";
+      } else {
+        acts.innerHTML = "<span>" + (done === s.episodes.length ? "السلسلة كلها متحمّلة ✓" : "متحمّل " + ar(done) + " من " + ar(s.episodes.length)) + "</span>";
+        const dlAll = document.createElement("button");
+        dlAll.className = "ghost-btn";
+        dlAll.textContent = done === s.episodes.length ? "متكاملة" : "نزّل السلسلة";
+        dlAll.disabled = done === s.episodes.length;
+        dlAll.addEventListener("click", () => downloadSeries(s));
+        acts.appendChild(dlAll);
+      }
       body.appendChild(acts);
       const ul = document.createElement("ul");
       ul.className = "list";
-      s.episodes.forEach((ep) => ul.appendChild(epRow(ep)));
+      s.episodes.forEach((ep) => ul.appendChild(epRow(ep, s)));
       body.appendChild(ul);
       card.appendChild(body);
     }
     return card;
   }
 
-  function epRow(ep) {
+  function epRow(ep, s) {
     const li = document.createElement("li");
+    const stream = !!(s && s.streamOnly);
     const saved = state.dl[ep.id], busy = state.busy[ep.id];
     li.className = "ep" + (state.ep && state.ep.id === ep.id ? " playing" : "") + (!saved && !navigator.onLine ? " offline-only" : "");
     const main = document.createElement("button");
@@ -193,14 +200,22 @@
       '<span class="ep-num">' + ar(ep.n) + "</span>" +
       '<span class="ep-body"><span class="ep-title">' + esc(ep.title) + "</span>" +
       '<span class="ep-meta">' + fmtDur(ep.dur) + " · " + fmtSize(ep.size) +
-      (saved ? ' · <span class="done">محفوظة على الموبايل</span>' : (navigator.onLine ? "" : " · محتاجة نت")) + "</span></span>";
+      (stream ? (navigator.onLine ? "" : ' · <span class="net-inline">محتاجة نت</span>') : (saved ? ' · <span class="done">محفوظة على الموبايل</span>' : (navigator.onLine ? "" : " · محتاجة نت"))) + "</span></span>";
     main.addEventListener("click", () => playEp(ep.id, true));
+    li.appendChild(main);
+    if (stream) {
+      const badge = document.createElement("span");
+      badge.className = "ep-net";
+      badge.textContent = "▶";
+      li.appendChild(badge);
+      return li;
+    }
     const dl = document.createElement("button");
     dl.className = "ep-dl" + (saved ? " done" : busy ? " busy" : "");
     if (busy) dl.innerHTML = '<span>جاري التحميل</span><span class="dl-size">' + ar(Math.round((busy.got / busy.total) * 100)) + "٪</span>";
     else if (saved) { dl.innerHTML = "<span>محفوظة ✓</span>"; dl.addEventListener("click", () => removeEp(ep)); }
     else { dl.innerHTML = '<span>نزّل</span><span class="dl-size">' + fmtSize(ep.size) + "</span>"; dl.addEventListener("click", () => startDownload(ep)); }
-    li.appendChild(main); li.appendChild(dl);
+    li.appendChild(dl);
     return li;
   }
 

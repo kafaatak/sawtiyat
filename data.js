@@ -1,4 +1,5 @@
 // بيانات الحلقات — كل رابط متحقَّق منه (HTTP 206، audio/mpeg، الحجم مطابق للمصدر)
+// أقسام البودكاست (streamOnly) بتتشغّل من النت من RSS البودكاست، ومفيهاش تحميل أوفلاين.
 const APP_DATA = {
  "sections": [
   {
@@ -685,74 +686,655 @@ const APP_DATA = {
    ],
    "totalSize": 700883171
   },
-   {
-   "key": "isra",
-   "name": "الإسراء والمعراج",
-   "series": "الإسراء والمعراج",
-   "sheikh": "الشيخ عطية محمد سالم",
-   "sourceUrl": "https://archive.org/details/KhalidAlesraWaAlme3raj",
-   "itemTitle": "قصة الإسراء والمعراج - الشيخ عطية محمد سالم (ألقاها في المسجد النبوي)",
-   "license": "غير مذكور",
-   "licenseUrl": "",
+  {
+   "key": "maghamsi-podcast",
+   "name": "بودكاست قبل الغروب",
+   "series": "بودكاست قبل الغروب",
+   "sheikh": "الشيخ صالح المغامسي",
+   "streamOnly": true,
+   "itemTitle": "قبل الغروب — إنتاج مايكس",
+   "sourceUrl": "https://micspod.com/programs/qabl-alghurub",
+   "note": "بودكاست حواري مع الشيخ، إنتاج مايكس. بيتشغّل من النت مباشرة — مفيش تحميل أوفلاين زي الخطب.",
    "episodes": [
     {
-     "id": "isr1",
+     "id": "pg1",
      "n": 1,
-     "title": "الحلقة ١",
-     "url": "https://archive.org/download/KhalidAlesraWaAlme3raj/0001%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20%D9%88%20%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D8%A7%D8%AC.mp3",
-     "size": 12881275,
-     "dur": 3219.81
+     "title": "قبل الغروب مع الشيخ صالح المغامسي",
+     "url": "https://media.podeo.co/episodes/Nzc3ODM/audio.mp3",
+     "size": 46522743,
+     "dur": 2872
     },
     {
-     "id": "isr2",
+     "id": "pg2",
      "n": 2,
-     "title": "الحلقة ٢",
-     "url": "https://archive.org/download/KhalidAlesraWaAlme3raj/0002%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20%D9%88%20%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D8%A7%D8%AC.mp3",
-     "size": 26567453,
-     "dur": 6641.35
+     "title": "أخبار الشعراء",
+     "url": "https://media.podeo.co/episodes/Nzc3Nzk/audio.mp3",
+     "size": 43978180,
+     "dur": 2713
     },
     {
-     "id": "isr3",
+     "id": "pg3",
      "n": 3,
-     "title": "الحلقة ٣",
-     "url": "https://archive.org/download/KhalidAlesraWaAlme3raj/0003%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20%D9%88%20%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D8%A7%D8%AC.mp3",
-     "size": 13744465,
-     "dur": 3435.6
+     "title": "أخبار الشعراء - الجزء الثاني",
+     "url": "https://media.podeo.co/episodes/Nzc3NzY/audio.mp3",
+     "size": 45261805,
+     "dur": 2802
     },
     {
-     "id": "isr4",
+     "id": "pg4",
      "n": 4,
-     "title": "الحلقة ٤",
-     "url": "https://archive.org/download/KhalidAlesraWaAlme3raj/0004%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20%D9%88%20%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D8%A7%D8%AC.mp3",
-     "size": 13489301,
-     "dur": 3371.81
+     "title": "أخبار النابغة الذبياني",
+     "url": "https://media.podeo.co/episodes/Nzc3NzU/audio.mp3",
+     "size": 39905310,
+     "dur": 2469
     },
     {
-     "id": "isr5",
+     "id": "pg5",
      "n": 5,
-     "title": "الحلقة ٥",
-     "url": "https://archive.org/download/KhalidAlesraWaAlme3raj/0005%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20%D9%88%20%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D8%A7%D8%AC.mp3",
-     "size": 13447400,
-     "dur": 3361.34
+     "title": "سفينة نوح",
+     "url": "https://media.podeo.co/episodes/Nzc3NzI/audio.mp3",
+     "size": 20583334,
+     "dur": 1258
     },
     {
-     "id": "isr6",
+     "id": "pg6",
      "n": 6,
-     "title": "الحلقة ٦",
-     "url": "https://archive.org/download/KhalidAlesraWaAlme3raj/0006%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20%D9%88%20%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D8%A7%D8%AC.mp3",
-     "size": 13697445,
-     "dur": 3423.85
+     "title": "الزكاة",
+     "url": "https://media.podeo.co/episodes/Nzc3NzA/audio.mp3",
+     "size": 29547357,
+     "dur": 1818
     },
     {
-     "id": "isr7",
+     "id": "pg7",
      "n": 7,
-     "title": "الحلقة ٧",
-     "url": "https://archive.org/download/KhalidAlesraWaAlme3raj/0007%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20%D9%88%20%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D8%A7%D8%AC.mp3",
-     "size": 13815518,
-     "dur": 3453.37
+     "title": "المال",
+     "url": "https://media.podeo.co/episodes/Nzc3Njc/audio.mp3",
+     "size": 29362203,
+     "dur": 1802
+    },
+    {
+     "id": "pg8",
+     "n": 8,
+     "title": "السرور",
+     "url": "https://media.podeo.co/episodes/Nzc3NjU/audio.mp3",
+     "size": 35151580,
+     "dur": 2169
+    },
+    {
+     "id": "pg9",
+     "n": 9,
+     "title": "نشأة النحو",
+     "url": "https://media.podeo.co/episodes/Nzc3NjM/audio.mp3",
+     "size": 31905667,
+     "dur": 1961
+    },
+    {
+     "id": "pg10",
+     "n": 10,
+     "title": "الفطنة",
+     "url": "https://media.podeo.co/episodes/Nzc3NjE/audio.mp3",
+     "size": 28826925,
+     "dur": 1778
+    },
+    {
+     "id": "pg11",
+     "n": 11,
+     "title": "المأمون",
+     "url": "https://media.podeo.co/episodes/Nzc3NTk/audio.mp3",
+     "size": 27451091,
+     "dur": 1690
+    },
+    {
+     "id": "pg12",
+     "n": 12,
+     "title": "الحفظ",
+     "url": "https://media.podeo.co/episodes/Nzc3NTc/audio.mp3",
+     "size": 29066383,
+     "dur": 1781
+    },
+    {
+     "id": "pg13",
+     "n": 13,
+     "title": "أساطير الأولين",
+     "url": "https://media.podeo.co/episodes/Nzc3NTQ/audio.mp3",
+     "size": 26258185,
+     "dur": 1604
+    },
+    {
+     "id": "pg14",
+     "n": 14,
+     "title": "العشر الأواخر",
+     "url": "https://media.podeo.co/episodes/Nzc3NTI/audio.mp3",
+     "size": 28190213,
+     "dur": 1734
+    },
+    {
+     "id": "pg15",
+     "n": 15,
+     "title": "تفاريق العصا",
+     "url": "https://media.podeo.co/episodes/Nzc3NDk/audio.mp3",
+     "size": 29969324,
+     "dur": 1838
+    },
+    {
+     "id": "pg16",
+     "n": 16,
+     "title": "عمران بن حطان",
+     "url": "https://media.podeo.co/episodes/Nzc3NDc/audio.mp3",
+     "size": 34120535,
+     "dur": 2104
+    },
+    {
+     "id": "pg17",
+     "n": 17,
+     "title": "الأسد في التراث العربي",
+     "url": "https://media.podeo.co/episodes/Nzc3NDQ/audio.mp3",
+     "size": 36916549,
+     "dur": 2268
+    },
+    {
+     "id": "pg18",
+     "n": 18,
+     "title": "أنساب العرب",
+     "url": "https://media.podeo.co/episodes/Nzc3NDE/audio.mp3",
+     "size": 31190195,
+     "dur": 1914
+    },
+    {
+     "id": "pg19",
+     "n": 19,
+     "title": "السلام",
+     "url": "https://media.podeo.co/episodes/Nzc3Mzg/audio.mp3",
+     "size": 28364610,
+     "dur": 1735
+    },
+    {
+     "id": "pg20",
+     "n": 20,
+     "title": "أسرار أهل الكهف مع الشيخ صالح المغامسي",
+     "url": "https://media.podeo.co/episodes/Nzc3Mzc/audio.mp3",
+     "size": 50799935,
+     "dur": 3170
+    },
+    {
+     "id": "pg21",
+     "n": 21,
+     "title": "قصة موسى والخضر مع الشيخ صالح المغامسي",
+     "url": "https://media.podeo.co/episodes/Nzc3MzU/audio.mp3",
+     "size": 43047545,
+     "dur": 2683
+    },
+    {
+     "id": "pg22",
+     "n": 22,
+     "title": "قصة يأجوج ومأجوج مع الشيخ صالح المغامسي",
+     "url": "https://media.podeo.co/episodes/Nzc3MzI/audio.mp3",
+     "size": 30927943,
+     "dur": 1930
+    },
+    {
+     "id": "pg23",
+     "n": 23,
+     "title": "الخاتمة العمرية",
+     "url": "https://media.podeo.co/episodes/Nzc3MzE/audio.mp3",
+     "size": 32863422,
+     "dur": 2050
+    },
+    {
+     "id": "pg24",
+     "n": 24,
+     "title": "تساؤلات قرآنية",
+     "url": "https://media.podeo.co/episodes/Nzc3Mjg/audio.mp3",
+     "size": 24006469,
+     "dur": 1497
+    },
+    {
+     "id": "pg25",
+     "n": 25,
+     "title": "عسى الله أن يتوب عليهم",
+     "url": "https://media.podeo.co/episodes/Nzc3Mjc/audio.mp3",
+     "size": 19590030,
+     "dur": 1221
+    },
+    {
+     "id": "pg26",
+     "n": 26,
+     "title": "الفصاحة",
+     "url": "https://media.podeo.co/episodes/Nzc3MjQ/audio.mp3",
+     "size": 17843461,
+     "dur": 1111
+    },
+    {
+     "id": "pg27",
+     "n": 27,
+     "title": "المدبرات أمرا",
+     "url": "https://media.podeo.co/episodes/Nzc3MjE/audio.mp3",
+     "size": 21783573,
+     "dur": 1358
+    },
+    {
+     "id": "pg28",
+     "n": 28,
+     "title": "الشتاء",
+     "url": "https://media.podeo.co/episodes/Nzc3MTk/audio.mp3",
+     "size": 25138060,
+     "dur": 1568
     }
    ],
-   "totalSize": 107642857
-   }
+   "latest": "٣٠ ديسمبر ٢٠٢٣"
+  },
+  {
+   "key": "maghamsi-tafsir",
+   "name": "بودكاست تأملات قرآنية",
+   "series": "بودكاست تأملات قرآنية",
+   "sheikh": "الشيخ صالح المغامسي",
+   "streamOnly": true,
+   "itemTitle": "تأملات قرآنية — بودكاست محاضرات الشيخ",
+   "sourceUrl": "https://podcasts.apple.com/sa/podcast/id553189783",
+   "note": "تفسير سور القرآن، مرتب بترتيب المصحف. البودكاست معرَّف بأنه الرسمي على موقع الشيخ alrasekhoon.com. بيتشغّل من النت — مفيش تحميل أوفلاين.",
+   "episodes": [
+    {
+     "id": "mq1",
+     "n": 1,
+     "title": "سورة البقرة جـ ٢",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P1_surat_albaqara_2.mp3?dest-id=109118",
+     "size": 12568521,
+     "dur": 3143
+    },
+    {
+     "id": "mq2",
+     "n": 2,
+     "title": "سورة آل عمران جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P1_surat_alEmran_1.mp3?dest-id=109118",
+     "size": 10509341,
+     "dur": 2628
+    },
+    {
+     "id": "mq3",
+     "n": 3,
+     "title": "سورة آل عمران جـ ٢",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P1_surat_alEmran_2.mp3?dest-id=109118",
+     "size": 13042069,
+     "dur": 3261
+    },
+    {
+     "id": "mq4",
+     "n": 4,
+     "title": "سورة آل عمران جـ ٣",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P1_surat_alEmran_3.mp3?dest-id=109118",
+     "size": 12641387,
+     "dur": 3160
+    },
+    {
+     "id": "mq5",
+     "n": 5,
+     "title": "سورة النساء جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P1_surat_alNesaa_1.mp3?dest-id=109118",
+     "size": 10734386,
+     "dur": 2683
+    },
+    {
+     "id": "mq6",
+     "n": 6,
+     "title": "سورة النساء جـ ٢",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P1_surat_alNesaa_2.mp3?dest-id=109118",
+     "size": 10489044,
+     "dur": 2622
+    },
+    {
+     "id": "mq7",
+     "n": 7,
+     "title": "سورة المائدة جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P1_surat_alMaeda_1.mp3?dest-id=109118",
+     "size": 10404093,
+     "dur": 2600
+    },
+    {
+     "id": "mq8",
+     "n": 8,
+     "title": "سورة الأنعام جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P1_surat_alAnaam_1.mp3?dest-id=109118",
+     "size": 10265728,
+     "dur": 2567
+    },
+    {
+     "id": "mq9",
+     "n": 9,
+     "title": "سورة الأنعام جـ ٢",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P1_surat_alAnaam_2.mp3?dest-id=109118",
+     "size": 10076706,
+     "dur": 2520
+    },
+    {
+     "id": "mq10",
+     "n": 10,
+     "title": "سورة الأعراف جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P2_surat_alAaraf_1.mp3?dest-id=109118",
+     "size": 14199978,
+     "dur": 3550
+    },
+    {
+     "id": "mq11",
+     "n": 11,
+     "title": "سورة الأنفال جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P2_surat_alAnfal_1.mp3?dest-id=109118",
+     "size": 11564850,
+     "dur": 2892
+    },
+    {
+     "id": "mq12",
+     "n": 12,
+     "title": "سورة التوبة جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P2_surat_alTaobah_1.mp3?dest-id=109118",
+     "size": 12907335,
+     "dur": 3227
+    },
+    {
+     "id": "mq13",
+     "n": 13,
+     "title": "سورة التوبة جـ ٢",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P2_surat_alTaobah_2.mp3?dest-id=109118",
+     "size": 14220771,
+     "dur": 3556
+    },
+    {
+     "id": "mq14",
+     "n": 14,
+     "title": "سورة يونس جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P2_surat_Younes_1.mp3?dest-id=109118",
+     "size": 9786538,
+     "dur": 2447
+    },
+    {
+     "id": "mq15",
+     "n": 15,
+     "title": "سورة يونس جـ ٢",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P2_surat_Younes_2.mp3?dest-id=109118",
+     "size": 11756588,
+     "dur": 2940
+    },
+    {
+     "id": "mq16",
+     "n": 16,
+     "title": "سورة هود جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P3_surat_Hood_1.mp3?dest-id=109118",
+     "size": 12841945,
+     "dur": 3210
+    },
+    {
+     "id": "mq17",
+     "n": 17,
+     "title": "سورة هود جـ ٢",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P3_surat_Hood_2.mp3?dest-id=109118",
+     "size": 11337187,
+     "dur": 2834
+    },
+    {
+     "id": "mq18",
+     "n": 18,
+     "title": "سورة الرعد جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P3_surat_AlRaad_1.mp3?dest-id=109118",
+     "size": 11261952,
+     "dur": 2816
+    },
+    {
+     "id": "mq19",
+     "n": 19,
+     "title": "سورة ابراهيم جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P3_surat_Ibrahim_1.mp3?dest-id=109118",
+     "size": 10565632,
+     "dur": 2642
+    },
+    {
+     "id": "mq20",
+     "n": 20,
+     "title": "سورة الحجر جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/smaghamsi.jpg?dest-id=109118",
+     "size": 35557,
+     "dur": 9
+    },
+    {
+     "id": "mq21",
+     "n": 21,
+     "title": "سورة النحل جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P3_surat_AlNahl_1.mp3?dest-id=109118",
+     "size": 11616256,
+     "dur": 2904
+    },
+    {
+     "id": "mq22",
+     "n": 22,
+     "title": "سورة النحل جـ ٢",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P3_surat_AlNahl_2.mp3?dest-id=109118",
+     "size": 10815488,
+     "dur": 2704
+    },
+    {
+     "id": "mq23",
+     "n": 23,
+     "title": "سورة اسراء جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P3_surat_AlEsraa_1.mp3?dest-id=109118",
+     "size": 12310528,
+     "dur": 3078
+    },
+    {
+     "id": "mq24",
+     "n": 24,
+     "title": "سورة الاسراء جـ ٢",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P3_surat_AlEsraa_2.mp3?dest-id=109118",
+     "size": 13524992,
+     "dur": 3382
+    },
+    {
+     "id": "mq25",
+     "n": 25,
+     "title": "سورة الكهف جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P4_surat_AlKahf_1.mp3?dest-id=109118",
+     "size": 13496320,
+     "dur": 3374
+    },
+    {
+     "id": "mq26",
+     "n": 26,
+     "title": "سورة الكهف جـ ٢",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P4_surat_AlKahf_2.mp3?dest-id=109118",
+     "size": 11415552,
+     "dur": 2854
+    },
+    {
+     "id": "mq27",
+     "n": 27,
+     "title": "سورة مريم جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P4_surat_Maryam_1.mp3?dest-id=109118",
+     "size": 13344768,
+     "dur": 3336
+    },
+    {
+     "id": "mq28",
+     "n": 28,
+     "title": "سورة طه جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P4_surat_Taha_1.mp3?dest-id=109118",
+     "size": 12077056,
+     "dur": 3019
+    },
+    {
+     "id": "mq29",
+     "n": 29,
+     "title": "سورة طه جـ ٢",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P4_surat_Taha_2.mp3?dest-id=109118",
+     "size": 11726848,
+     "dur": 2932
+    },
+    {
+     "id": "mq30",
+     "n": 30,
+     "title": "سورة الأنبياء جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P4_surat_AlAnbyaa_1.mp3?dest-id=109118",
+     "size": 11362304,
+     "dur": 2841
+    },
+    {
+     "id": "mq31",
+     "n": 31,
+     "title": "سورة الحج جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P4_surat_AlHaj_1.mp3?dest-id=109118",
+     "size": 9973760,
+     "dur": 2494
+    },
+    {
+     "id": "mq32",
+     "n": 32,
+     "title": "سورة المؤمنون جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P4_surat_AlMoamenon_1.mp3?dest-id=109118",
+     "size": 10702848,
+     "dur": 2676
+    },
+    {
+     "id": "mq33",
+     "n": 33,
+     "title": "سورة النور جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P4_surat_AlNoor_1.mp3?dest-id=109118",
+     "size": 11378688,
+     "dur": 2845
+    },
+    {
+     "id": "mq34",
+     "n": 34,
+     "title": "سورة النور جـ ٢",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P4_surat_AlNoor_2.mp3?dest-id=109118",
+     "size": 11644928,
+     "dur": 2911
+    },
+    {
+     "id": "mq35",
+     "n": 35,
+     "title": "سورة الشعراء جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P5_surat_AlShoaara_1.mp3?dest-id=109118",
+     "size": 13585557,
+     "dur": 3375
+    },
+    {
+     "id": "mq36",
+     "n": 36,
+     "title": "سورة النمل جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P5_surat_AlNamel_1.mp3?dest-id=109118",
+     "size": 14498380,
+     "dur": 3603
+    },
+    {
+     "id": "mq37",
+     "n": 37,
+     "title": "سورة القصص جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P5_surat_AlQasas_1.mp3?dest-id=109118",
+     "size": 14251157,
+     "dur": 3541
+    },
+    {
+     "id": "mq38",
+     "n": 38,
+     "title": "سورة العنكبوت جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P5_surat_AlAankabot_1.mp3?dest-id=109118",
+     "size": 15809831,
+     "dur": 3931
+    },
+    {
+     "id": "mq39",
+     "n": 39,
+     "title": "سورة الروم جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P5_surat_AlRoom_1.mp3?dest-id=109118",
+     "size": 13299046,
+     "dur": 3303
+    },
+    {
+     "id": "mq40",
+     "n": 40,
+     "title": "سورة الأحزاب جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P5_surat_AlAhzab_1.mp3?dest-id=109118",
+     "size": 13253697,
+     "dur": 3292
+    },
+    {
+     "id": "mq41",
+     "n": 41,
+     "title": "سورة الأحزاب جـ ٢",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P5_surat_AlAhzab_2.mp3?dest-id=109118",
+     "size": 12468248,
+     "dur": 3096
+    },
+    {
+     "id": "mq42",
+     "n": 42,
+     "title": "سورة سبأ جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P5_surat_Saba_1.mp3?dest-id=109118",
+     "size": 12895506,
+     "dur": 3202
+    },
+    {
+     "id": "mq43",
+     "n": 43,
+     "title": "سورة فاطر جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P5_surat_Fater_1.mp3?dest-id=109118",
+     "size": 13180241,
+     "dur": 3274
+    },
+    {
+     "id": "mq44",
+     "n": 44,
+     "title": "سورة يس جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P5_surat_Yaseen_1.mp3?dest-id=109118",
+     "size": 13814703,
+     "dur": 3432
+    },
+    {
+     "id": "mq45",
+     "n": 45,
+     "title": "سورة الذاريات جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P2_surat_Alzaryat_1.mp3?dest-id=109118",
+     "size": 10516399,
+     "dur": 2630
+    },
+    {
+     "id": "mq46",
+     "n": 46,
+     "title": "سورة الطور جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P2_surat_AlTor_1.mp3?dest-id=109118",
+     "size": 10704585,
+     "dur": 2677
+    },
+    {
+     "id": "mq47",
+     "n": 47,
+     "title": "سورة النجم جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P2_surat_AlNajm_1.mp3?dest-id=109118",
+     "size": 13662796,
+     "dur": 3416
+    },
+    {
+     "id": "mq48",
+     "n": 48,
+     "title": "سورة القمر جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P2_surat_AlQamar_1.mp3?dest-id=109118",
+     "size": 13116628,
+     "dur": 3280
+    },
+    {
+     "id": "mq49",
+     "n": 49,
+     "title": "سورة الرحمن جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P2_surat_AlRahman_1.mp3?dest-id=109118",
+     "size": 10088513,
+     "dur": 2523
+    },
+    {
+     "id": "mq50",
+     "n": 50,
+     "title": "سورة الجن جـ ١",
+     "url": "https://traffic.libsyn.com/secure/salehalmaghamsi/P2_surat_AlJen_1.mp3?dest-id=109118",
+     "size": 11232050,
+     "dur": 2808
+    }
+   ],
+   "latest": "أغسطس ٢٠١٢"
+  }
  ]
 };
