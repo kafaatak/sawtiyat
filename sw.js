@@ -17,7 +17,7 @@ self.addEventListener("fetch", (e) => {
   if (url.origin !== location.origin) return;
   if (url.pathname.endsWith("/data.js")) {
     // الشبكة الأول للبيانات، والكاش لو مفيش نت (عشان الأقسام الجديدة تظهر من غير انتظار)
-    e.respondWith(fetch(req).then((r) => { const cp = r.clone(); caches.open(CACHE).then((c) => c.put("./data.js", cp)); return r; })
+    e.respondWith(fetch(req, { cache: "no-store" }).then((r) => { const cp = r.clone(); caches.open(CACHE).then((c) => c.put("./data.js", cp)); return r; })
       .catch(() => caches.match("./data.js").then((r) => r || fetch(req))));
     return;
   }
