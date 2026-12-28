@@ -479,6 +479,211 @@ const APP_DATA = {
     }
    ],
    "totalSize": 429317871
+  },
+  {
+   "key": "maghamsi",
+   "name": "خطب ومواعظ",
+   "series": "خطب ومواعظ",
+   "sheikh": "الشيخ صالح المغامسي",
+   "sourceUrl": "https://archive.org/details/menhag_scholar_saleh-bin-awad-amqamsi",
+   "itemTitle": "دروس وخطب صالح بن عواد المغامسي - مكتبة منهاج المسلم",
+   "license": "غير مذكور",
+   "licenseUrl": "",
+   "episodes": [
+    {
+     "id": "mg1",
+     "n": 1,
+     "title": "وصايا للشباب",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D9%88%D8%B5%D8%A7%D9%8A%D8%A7_%D9%84%D9%84%D8%B4%D8%A8%D8%A7%D8%A8_22149.mp3",
+     "size": 20896039,
+     "dur": 2602.0
+    },
+    {
+     "id": "mg2",
+     "n": 2,
+     "title": "الشرف العظيم",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D8%A7%D9%84%D8%B4%D8%B1%D9%81_%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85_4016.mp3",
+     "size": 21437504,
+     "dur": 2669.69
+    },
+    {
+     "id": "mg3",
+     "n": 3,
+     "title": "مواقف إيمانية في رمضان",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D9%85%D9%88%D8%A7%D9%82%D9%81_%D8%A5%D9%8A%D9%85%D8%A7%D9%86%D9%8A%D8%A9_%D9%81%D9%8A_%D8%B1%D9%85%D8%B6%D8%A7%D9%86_22720.mp3",
+     "size": 46734694,
+     "dur": 2915.92
+    },
+    {
+     "id": "mg4",
+     "n": 4,
+     "title": "حياة القلوب",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D8%AD%D9%8A%D8%A7%D8%A9_%D8%A7%D9%84%D9%82%D9%84%D9%88%D8%A8_158.mp3",
+     "size": 25078464,
+     "dur": 3134.66
+    },
+    {
+     "id": "mg5",
+     "n": 5,
+     "title": "الفردوس الأعلى",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3_%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89_18819.mp3",
+     "size": 25325571,
+     "dur": 3155.7
+    },
+    {
+     "id": "mg6",
+     "n": 6,
+     "title": "فاجعة الفجر",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D9%81%D8%A7%D8%AC%D8%B9%D8%A9_%D8%A7%D9%84%D9%81%D8%AC%D8%B1_2036.mp3",
+     "size": 25392778,
+     "dur": 3173.83
+    },
+    {
+     "id": "mg7",
+     "n": 7,
+     "title": "ختامة مسك",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D8%AE%D8%AA%D8%A7%D9%85%D8%A9_%D9%85%D8%B3%D9%83_2031.mp3",
+     "size": 26086382,
+     "dur": 3260.53
+    },
+    {
+     "id": "mg8",
+     "n": 8,
+     "title": "وقفات مع آيات الله",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D9%88%D9%82%D9%81%D8%A7%D8%AA_%D9%85%D8%B9_%D8%A2%D9%8A%D8%A7%D8%AA_%D8%A7%D9%84%D9%84%D9%87_18653.mp3",
+     "size": 26599301,
+     "dur": 3314.91
+    },
+    {
+     "id": "mg9",
+     "n": 9,
+     "title": "نور التوحيد",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D9%86%D9%88%D8%B1_%D8%A7%D9%84%D8%AA%D9%88%D8%AD%D9%8A%D8%AF_10941.mp3",
+     "size": 26947085,
+     "dur": 3348.4
+    },
+    {
+     "id": "mg10",
+     "n": 10,
+     "title": "نور الحقيقة",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D9%86%D9%88%D8%B1_%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D8%A9_21157.mp3",
+     "size": 28185038,
+     "dur": 3513.13
+    },
+    {
+     "id": "mg11",
+     "n": 11,
+     "title": "أهل الله وخاصته",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D8%A3%D9%87%D9%84_%D8%A7%D9%84%D9%84%D9%87_%D9%88%D8%AE%D8%A7%D8%B5%D8%AA%D9%87_3056.mp3",
+     "size": 28297472,
+     "dur": 3527.18
+    },
+    {
+     "id": "mg12",
+     "n": 12,
+     "title": "دموع وتأملات",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D8%AF%D9%85%D9%88%D8%B9_%D9%88%D8%AA%D8%A3%D9%85%D9%84%D8%A7%D8%AA_2037.mp3",
+     "size": 28306247,
+     "dur": 3528.28
+    },
+    {
+     "id": "mg13",
+     "n": 13,
+     "title": "فأعلم أنه لا إله إلا الله",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D9%81%D8%A3%D8%B9%D9%84%D9%85_%D8%A3%D9%86%D9%87_%D9%84%D8%A7_%D8%A5%D9%84%D9%87_%D8%A5%D9%84%D8%A7_%D8%A7%D9%84%D9%84%D9%87_19824.mp3",
+     "size": 28342400,
+     "dur": 3532.8
+    },
+    {
+     "id": "mg14",
+     "n": 14,
+     "title": "حالنا في رمضان",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D8%AD%D8%A7%D9%84%D9%86%D8%A7_%D9%81%D9%8A_%D8%B1%D9%85%D8%B6%D8%A7%D9%86_142.mp3",
+     "size": 28803264,
+     "dur": 3600.26
+    },
+    {
+     "id": "mg15",
+     "n": 15,
+     "title": "الحياة مع القرآن",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9_%D9%85%D8%B9_%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86_22304.mp3",
+     "size": 28899749,
+     "dur": 3602.47
+    },
+    {
+     "id": "mg16",
+     "n": 16,
+     "title": "وإن عدتم عدنا",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D9%88%D9%8E%D8%A5%D9%90%D9%86%D9%92_%D8%B9%D9%8F%D8%AF%D8%AA%D9%8F%D9%91%D9%85%D9%92_%D8%B9%D9%8F%D8%AF%D9%92%D9%86%D9%8E%D8%A7_2032.mp3",
+     "size": 29746241,
+     "dur": 3718.01
+    },
+    {
+     "id": "mg17",
+     "n": 17,
+     "title": "وعجلت إليك ربي لترضى",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D9%88%D8%B9%D8%AC%D9%84%D8%AA_%D8%A5%D9%84%D9%8A%D9%83_%D8%B1%D9%8A%D9%8A_%D9%84%D8%AA%D8%B1%D8%B6%D9%89_18473.mp3",
+     "size": 29926047,
+     "dur": 3730.76
+    },
+    {
+     "id": "mg18",
+     "n": 18,
+     "title": "آيات وعظات",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D8%A2%D9%8A%D8%A7%D8%AA_%D9%88_%D8%B9%D8%B8%D8%A7%D8%AA_3052.mp3",
+     "size": 30179072,
+     "dur": 3762.38
+    },
+    {
+     "id": "mg19",
+     "n": 19,
+     "title": "تاج الخشية",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D8%AA%D8%A7%D8%AC_%D8%A7%D9%84%D8%AE%D8%B4%D9%8A%D8%A9_10952.mp3",
+     "size": 30332471,
+     "dur": 3781.3
+    },
+    {
+     "id": "mg20",
+     "n": 20,
+     "title": "الأيام الخالية",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D8%A7%D9%84%D8%A3%D9%8A%D8%A7%D9%85_%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D9%8A%D8%A9_22207.mp3",
+     "size": 30703242,
+     "dur": 3827.91
+    },
+    {
+     "id": "mg21",
+     "n": 21,
+     "title": "آيات وتأملات",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D8%A2%D9%8A%D8%A7%D8%AA_%D9%88_%D8%AA%D8%A3%D9%85%D9%84%D8%A7%D8%AA_16217.mp3",
+     "size": 32554802,
+     "dur": 4059.35
+    },
+    {
+     "id": "mg22",
+     "n": 22,
+     "title": "طبت حياً وميتاً",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D8%B7%D8%A8%D8%AA_%D8%AD%D9%8A%D8%A7%D9%8B_%D9%88_%D9%85%D9%8A%D8%AA%D8%A7%D9%8B_903.mp3",
+     "size": 32676344,
+     "dur": 4082.99
+    },
+    {
+     "id": "mg23",
+     "n": 23,
+     "title": "الإيمان وأثره في حياة الإنسان",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D8%A7%D9%84%D8%A5%D9%8A%D9%85%D8%A7%D9%86_%D9%88_%D8%A3%D8%AB%D8%B1%D9%87_%D9%81%D9%8A_%D8%AD%D9%8A%D8%A7%D8%A9_%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86_12428.mp3",
+     "size": 34695872,
+     "dur": 4329.29
+    },
+    {
+     "id": "mg24",
+     "n": 24,
+     "title": "الحبيب وساعات الرحيل",
+     "url": "https://archive.org/download/menhag_scholar_saleh-bin-awad-amqamsi/%D8%A7%D9%84%D8%AD%D8%A8%D9%8A%D8%A8_%D9%88_%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%84_2041.mp3",
+     "size": 34737092,
+     "dur": 4341.86
+    }
+   ],
+   "totalSize": 700883171
   }
  ]
 };
