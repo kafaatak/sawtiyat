@@ -1341,7 +1341,7 @@ const APP_DATA = {
    "name": "الإسراء والمعراج",
    "series": "الإسراء والمعراج",
    "sheikh": "الشيخ عطية محمد سالم",
-   "sourceUrl": "https://archive.org/details/KhalidAlesraWaAlme3raj",
+   "sourceUrl": "https://archive.org/details/AlEsraWaAlme3raj",
    "itemTitle": "قصة الإسراء والمعراج - الشيخ عطية محمد سالم (ألقاها في المسجد النبوي)",
    "license": "غير مذكور",
    "licenseUrl": "",
@@ -1350,7 +1350,7 @@ const APP_DATA = {
      "id": "isr1",
      "n": 1,
      "title": "الحلقة ١",
-     "url": "https://archive.org/download/KhalidAlesraWaAlme3raj/0001%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20%D9%88%20%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D8%A7%D8%AC.mp3",
+     "url": "https://archive.org/download/AlEsraWaAlme3raj/0001.mp3",
      "size": 12881275,
      "dur": 3219.81
     },
@@ -1358,7 +1358,7 @@ const APP_DATA = {
      "id": "isr2",
      "n": 2,
      "title": "الحلقة ٢",
-     "url": "https://archive.org/download/KhalidAlesraWaAlme3raj/0002%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20%D9%88%20%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D8%A7%D8%AC.mp3",
+     "url": "https://archive.org/download/AlEsraWaAlme3raj/0002.mp3",
      "size": 26567453,
      "dur": 6641.35
     },
@@ -1366,7 +1366,7 @@ const APP_DATA = {
      "id": "isr3",
      "n": 3,
      "title": "الحلقة ٣",
-     "url": "https://archive.org/download/KhalidAlesraWaAlme3raj/0003%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20%D9%88%20%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D8%A7%D8%AC.mp3",
+     "url": "https://archive.org/download/AlEsraWaAlme3raj/0003.mp3",
      "size": 13744465,
      "dur": 3435.6
     },
@@ -1374,7 +1374,7 @@ const APP_DATA = {
      "id": "isr4",
      "n": 4,
      "title": "الحلقة ٤",
-     "url": "https://archive.org/download/KhalidAlesraWaAlme3raj/0004%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20%D9%88%20%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D8%A7%D8%AC.mp3",
+     "url": "https://archive.org/download/AlEsraWaAlme3raj/0004.mp3",
      "size": 13489301,
      "dur": 3371.81
     },
@@ -1382,7 +1382,7 @@ const APP_DATA = {
      "id": "isr5",
      "n": 5,
      "title": "الحلقة ٥",
-     "url": "https://archive.org/download/KhalidAlesraWaAlme3raj/0005%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20%D9%88%20%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D8%A7%D8%AC.mp3",
+     "url": "https://archive.org/download/AlEsraWaAlme3raj/0005.mp3",
      "size": 13447400,
      "dur": 3361.34
     },
@@ -1390,7 +1390,7 @@ const APP_DATA = {
      "id": "isr6",
      "n": 6,
      "title": "الحلقة ٦",
-     "url": "https://archive.org/download/KhalidAlesraWaAlme3raj/0006%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20%D9%88%20%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D8%A7%D8%AC.mp3",
+     "url": "https://archive.org/download/AlEsraWaAlme3raj/0006.mp3",
      "size": 13697445,
      "dur": 3423.85
     },
@@ -1398,7 +1398,7 @@ const APP_DATA = {
      "id": "isr7",
      "n": 7,
      "title": "الحلقة ٧",
-     "url": "https://archive.org/download/KhalidAlesraWaAlme3raj/0007%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20%D9%88%20%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D8%A7%D8%AC.mp3",
+     "url": "https://archive.org/download/AlEsraWaAlme3raj/0007.mp3",
      "size": 13815518,
      "dur": 3453.37
     }
